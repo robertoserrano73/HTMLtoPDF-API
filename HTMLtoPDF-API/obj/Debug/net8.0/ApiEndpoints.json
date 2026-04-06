@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "HTMLtoPDF.API.Controllers.PdfController",
+    "Method": "GeneratePdf",
+    "RelativePath": "api/Pdf/generate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "HTMLtoPDF.API.Models.PdfRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

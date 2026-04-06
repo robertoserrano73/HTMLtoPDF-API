@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|c:\\aplicativos\\c#.net\\vs2022\\web\\htmltopdf-api\\htmltopdf-api\\services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|solutionrelative:htmltopdf-api\\services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|c:\\aplicativos\\c#.net\\vs2022\\web\\htmltopdf-api\\htmltopdf-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|solutionrelative:htmltopdf-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|c:\\aplicativos\\c#.net\\vs2022\\web\\htmltopdf-api\\htmltopdf-api\\models\\pdfrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|solutionrelative:htmltopdf-api\\models\\pdfrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|c:\\aplicativos\\c#.net\\vs2022\\web\\htmltopdf-api\\htmltopdf-api\\services\\customimageprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|solutionrelative:htmltopdf-api\\services\\customimageprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|c:\\aplicativos\\c#.net\\vs2022\\web\\htmltopdf-api\\htmltopdf-api\\services\\ipdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|solutionrelative:htmltopdf-api\\services\\ipdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|c:\\aplicativos\\c#.net\\vs2022\\web\\htmltopdf-api\\htmltopdf-api\\controllers\\pdfcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|solutionrelative:htmltopdf-api\\controllers\\pdfcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|c:\\aplicativos\\c#.net\\vs2022\\web\\htmltopdf-api\\htmltopdf-api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|solutionrelative:htmltopdf-api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|c:\\aplicativos\\c#.net\\vs2022\\web\\htmltopdf-api\\htmltopdf-api\\middleware\\apikeymiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|solutionrelative:htmltopdf-api\\middleware\\apikeymiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|c:\\aplicativos\\c#.net\\vs2022\\web\\htmltopdf-api\\htmltopdf-api\\services\\iapikeyvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|solutionrelative:htmltopdf-api\\services\\iapikeyvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|c:\\aplicativos\\c#.net\\vs2022\\web\\htmltopdf-api\\htmltopdf-api\\htmltopdf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|solutionrelative:htmltopdf-api\\htmltopdf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|c:\\aplicativos\\c#.net\\vs2022\\web\\htmltopdf-api\\htmltopdf-api\\services\\apikeyvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ADDA714-1F69-4101-A7AD-43BD28F66663}|HTMLtoPDF-API\\HTMLtoPDF.csproj|solutionrelative:htmltopdf-api\\services\\apikeyvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApiKeyValidator.cs",
+              "DocumentMoniker": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\Services\\ApiKeyValidator.cs",
+              "RelativeDocumentMoniker": "HTMLtoPDF-API\\Services\\ApiKeyValidator.cs",
+              "ToolTip": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\Services\\ApiKeyValidator.cs",
+              "RelativeToolTip": "HTMLtoPDF-API\\Services\\ApiKeyValidator.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA5wGYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T15:17:21.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IApiKeyValidator.cs",
+              "DocumentMoniker": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\Services\\IApiKeyValidator.cs",
+              "RelativeDocumentMoniker": "HTMLtoPDF-API\\Services\\IApiKeyValidator.cs",
+              "ToolTip": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\Services\\IApiKeyValidator.cs",
+              "RelativeToolTip": "HTMLtoPDF-API\\Services\\IApiKeyValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T15:16:52.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApiKeyMiddleware.cs",
+              "DocumentMoniker": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\Middleware\\ApiKeyMiddleware.cs",
+              "RelativeDocumentMoniker": "HTMLtoPDF-API\\Middleware\\ApiKeyMiddleware.cs",
+              "ToolTip": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\Middleware\\ApiKeyMiddleware.cs",
+              "RelativeToolTip": "HTMLtoPDF-API\\Middleware\\ApiKeyMiddleware.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowDUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T15:13:56.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\Program.cs",
+              "RelativeDocumentMoniker": "HTMLtoPDF-API\\Program.cs",
+              "ToolTip": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\Program.cs",
+              "RelativeToolTip": "HTMLtoPDF-API\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T13:58:28.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\appsettings.json",
+              "RelativeDocumentMoniker": "HTMLtoPDF-API\\appsettings.json",
+              "ToolTip": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\appsettings.json",
+              "RelativeToolTip": "HTMLtoPDF-API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-17T13:58:01.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PdfController.cs",
+              "DocumentMoniker": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\Controllers\\PdfController.cs",
+              "RelativeDocumentMoniker": "HTMLtoPDF-API\\Controllers\\PdfController.cs",
+              "ToolTip": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\Controllers\\PdfController.cs",
+              "RelativeToolTip": "HTMLtoPDF-API\\Controllers\\PdfController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowDoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T13:56:49.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PdfService.cs",
+              "DocumentMoniker": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\Services\\PdfService.cs",
+              "RelativeDocumentMoniker": "HTMLtoPDF-API\\Services\\PdfService.cs",
+              "ToolTip": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\Services\\PdfService.cs",
+              "RelativeToolTip": "HTMLtoPDF-API\\Services\\PdfService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAApwCYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T13:55:54.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomImageProvider.cs",
+              "DocumentMoniker": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\Services\\CustomImageProvider.cs",
+              "RelativeDocumentMoniker": "HTMLtoPDF-API\\Services\\CustomImageProvider.cs",
+              "ToolTip": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\Services\\CustomImageProvider.cs",
+              "RelativeToolTip": "HTMLtoPDF-API\\Services\\CustomImageProvider.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T14:10:03.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HTMLtoPDF.csproj",
+              "DocumentMoniker": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\HTMLtoPDF.csproj",
+              "RelativeDocumentMoniker": "HTMLtoPDF-API\\HTMLtoPDF.csproj",
+              "ToolTip": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\HTMLtoPDF.csproj",
+              "RelativeToolTip": "HTMLtoPDF-API\\HTMLtoPDF.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-12T16:00:13.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IPdfService.cs",
+              "DocumentMoniker": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\Services\\IPdfService.cs",
+              "RelativeDocumentMoniker": "HTMLtoPDF-API\\Services\\IPdfService.cs",
+              "ToolTip": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\Services\\IPdfService.cs",
+              "RelativeToolTip": "HTMLtoPDF-API\\Services\\IPdfService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T13:55:00.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PdfRequest.cs",
+              "DocumentMoniker": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\Models\\PdfRequest.cs",
+              "RelativeDocumentMoniker": "HTMLtoPDF-API\\Models\\PdfRequest.cs",
+              "ToolTip": "C:\\Aplicativos\\C#.NET\\VS2022\\Web\\HTMLtoPDF-API\\HTMLtoPDF-API\\Models\\PdfRequest.cs",
+              "RelativeToolTip": "HTMLtoPDF-API\\Models\\PdfRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T13:53:15.807Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
